@@ -1,7 +1,7 @@
 def main():
     name = "Mario Smith"
 
-    print("Welcome to my programming survey!")
+    print("Welcome to my first Python programming project!")
     print("Do you enjoy learning Python?")
     answer = input()
 
