@@ -1,5 +1,5 @@
 def main():
-    name = "Your First and Last Name"
+    name = "Mario Smith"
 
     print("Welcome to my programming survey!")
     print("Do you enjoy learning Python?")
